@@ -1,4 +1,4 @@
-# The Levels of Modding
+# A Quick Note
 Modding is no easy task- it may take a little bit to adjust to a codebase.
 
 I say this because my codebase definitely isn't the best, as it *heavily* improved over the time since I started this passion project. You may see some things that are written terribly, and then you may see some things that are written with sanity in mind.
