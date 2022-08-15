@@ -32,26 +32,27 @@ A mod would be in a folder like shown.
 ## Starting Out
 Among the very first things you need to know is how the game loads mods.
 
-When making a mod- you will need to generate a *.NET* ***console application*** from a project template.
+Note that your mod will need a `static void Main()` method in order to build properly.
 
-Follow the instructions below.
+As of **v1.0** of this mod loader, the entry point from a mod to Tanks Rebirth my by making a class named `MainRun`. From here, any method not named `Main()` will be run by Tanks Rebirth. These methods must be *static*.
 
-![image](https://user-images.githubusercontent.com/60587654/184576444-49e30f9b-f9b9-4c55-a1ab-4b0ef9ac9a48.png)
-![image](https://user-images.githubusercontent.com/60587654/184576540-ce0ce18c-b602-48a5-bcbc-5ade93581c92.png)
+![image](https://user-images.githubusercontent.com/60587654/184725265-bbc5c2ec-672e-45bd-8618-1408bb80f2a2.png)
 
-Name this to whatever you want- just be sure that the `.sln` name is the same as the folder.
+After installing the template, this is what should be inside of it.
 
-![image](https://user-images.githubusercontent.com/60587654/184577199-14adb66d-9303-4cc3-95cf-1bdc0e9c8837.png)
+Until the in-game mod skeleton maker is available, you will need to change the name of your `.csproj` file to what you want the name of the mod to be. Be sure that the folder name is the same as the name of your mod's project.
 
-**Be sure that "Place solution and project in the same directory" is checked**.
+If you are working with a stable, openly released version of the game (one of the [tags](https://github.com/RighteousRyan1/TanksRebirth/tags)), or self-build and choose to not change source, you can just leave the current version of the game's [DLL](https://www.techtarget.com/searchwindowsserver/definition/dynamic-link-library-DLL), as the template will always be updated with the most recent release of the game on this GitHub page.
 
-This is what you should see- given that you chose to start using the `.NET 6.0` runtime.
+But, if you are working with an in-development version of the game, I suggest changing this path to the current directory of your game until you decide to share it with someone.
 
-![image](https://user-images.githubusercontent.com/60587654/184577548-f9266659-edc1-4fe2-a231-895af7498172.png)
+![image](https://user-images.githubusercontent.com/60587654/184726786-1ce64bf4-4e56-4327-8a5c-dfb627762018.png)
 
-TODO: explain how to setup properly (method/class names, etc)
+When all of that is set up, all you have left to do is to open the `.csproj` with the IDE of your choice!
 
 ## Beginner
+
+TODO LATER: explain the basics of programming a mod- particularly for this game
 
 ## Intermediate
 
