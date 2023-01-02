@@ -16,8 +16,6 @@ Once you've installed LogMeIn Hamachi, you will need to make an account.
 
 Once you've created your account and signed back in, you are, if you are hosting, going to need to "**Create a new network**."
 
-![image](https://media.discordapp.net/attachments/912850560292646942/1045016879401537586/unknown.png?width=125&height=200)
-
 Once you're there, enter the Network ID (the username of the network) and the password of the network (and then confirm it).
 
 ![image](https://user-images.githubusercontent.com/60587654/203601592-67f7db24-ee8a-4fc0-b37e-46f620b083c6.png)
