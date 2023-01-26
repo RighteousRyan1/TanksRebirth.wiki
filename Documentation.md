@@ -1,26 +1,35 @@
-# TanksMod
+# Types
+
+Classes, structs, etc.
+
+## TanksMod
 
 IMPLEMENTS: `ILoadable`
 
-`string Name`
+`string Name`: The display name of this mod. Generally named the internal name, but split by PascalCase.
 
-The display name of this mod. Generally named the internal name, but split by PascalCase.
+`string InternalName`: The internal name of this mod. This is the name of the project the mod was built in.
 
-`string InternalName`
+`void OnLoad()`: This method is called when your mod is loaded. Use this method to initialize hooking, add things to your mod, load content, etc.
 
-The internal name of this mod. This is the name of the project the mod was built in.
+`void OnUnload()`: This method is called when your mod is unloaded. BE SURE to remove hooking, unsubscribe events, unload assets, and everything else that may remain in memory otherwise when your mod unloads, unused memory may remain.
 
-`void OnLoad` : `ILoadable`
+## ModLoader
 
-This method is called when your mod is loaded. Use this method to initialize hooking, add things to your mod, load content, etc.
+`const string ModNETVersion`: The `.NET` version being used via the game, and thus will be necessary to let the game compile your mod.
 
-`void OnUnload` : `ILoadable`
+`string ModsPath`: The path to where the game expects mods to be in order to load them. Can be particularly useful for loading assets.
 
-This method is called when your mod is unloaded. BE SURE to remove hooking, unsubscribe events, unload assets, and everything else that may remain in memory otherwise when your mod unloads, unused memory may remain.
+`LoadStatus Status`: The current status of the mod loader. This can be `Inactive`, `Unloading`, `Loading`, `Compiling`, `Sandboxing`, or `Complete`.
 
 # Events
 
 Subscribe your methods to these for full effect!
+
+## ModLoader
+
+`OnFinishModLoading()`: Invoked when all mods are finished loading.
+`OnModPostLoad(TanksMod mod)`: Invoked when a mod is loaded. Said mod is also passed into this event.
 
 ## AITank
 
