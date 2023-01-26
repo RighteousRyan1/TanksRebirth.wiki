@@ -29,37 +29,49 @@ Subscribe your methods to these for full effect!
 ## Block
 
 `OnPostUpdate(Block)`: Invoked after a given `Block` is updated.
+
 `OnPostRender(Block)`: Invoked after a given `Block` is rendered.
+
 `OnInitialize(Block)`: Invoked after a given `Block` is initialized/constructed.
 
 ## Crate
 
 `OnPostUpdate(Crate)`: Invoked after a given `Crate` is updated.
+
 `OnPostRender(Crate)`: Invoked after a given `Crate` is rendered.
+
 `OnOpen(Crate)`: Invoked after a given `Crate` is opened, and after all of the opening logic is ran.
 
 ## Explosion
 
 `OnPostUpdate(Explosion)`: Invoked after a given `Explosion` is updated.
+
 `OnPostRender(Explosion)`: Invoked after a given `Explosion` is rendered.
 
 ## GameHandler
 
-`OnLoadTankScene()`: Invoked after the game's scene is finished loading (music, ambience tracks, graphics)
+`OnLoadTankScene()`: Invoked after the game's scene is finished loading (music, ambience tracks, graphics).
+
 `OnPostUpdate()`: Invoked after an entire update cycle.
+
 `OnPostRender()`: Invoked after an entire render cycle.
+
 `OnMissionCleanup()`: Invoked after the game scene is cleaned up (i.e: to prepare the next mission in a campaign).
 
 ## MapRenderer
 
 `PostLoadBounds()`: Invoked after the game's map's boundary graphics model (the (normally) wooden blocks enclosing the playing field) is loaded.
+
 `PostLoadFloor()`: Invoked after the game's map's floor graphics model (the (normally) wooden plane inside the boundary) is loaded.
+
 `PostLoadTextures()`: Invoked after the textures that are applied to the map's meshes are loaded, but not applied.
 
 ## Mine
 
 `OnPostUpdate(Mine)`: Invoked after a given `Explosion` is updated.
+
 `OnPostRender(Mine)`: Invoked after a given `Explosion` is rendered.
+
 `OnExplode(Mine)`: Invoked after a mine is set to explode, and a new `Explosion` is created.
 
 ## Powerup
@@ -69,18 +81,27 @@ To be documented...
 ## Shell
 
 `OnPostUpdate(Shell)`: Invoked after a given `Shell` is updated.
+
 `OnPostRender(Shell)`: Invoked after a given `Shell` is rendered.
+
 `OnRicochetWithBlock(Block, Shell)`: Invoked when a given `Shell` ricochets with a `Block` obstacle.
+
 `OnRicochet(Shell)`: Invoked when this ricochets at all.
+
 `OnDestroy(Shell)`: Invoked when a given `Shell` is destroyed.
 
 ## Tank
 
 `OnPostUpdate(Tank)`: Invoked after a given `Tank` is updated.
+
 `OnPostRender(Tank)`: Invoked after a given `Tank` is rendered.
+
 `OnDamage(Tank, bool, ITankHurtContext)`: Invoked when a given `Tank` is damaged by any means.
+
 `PostApplyDefaults(Tank, TankProperties)`: Invoked when a given `Tank` has defaults applied to it.
+
 `OnShoot(Tank, Shell)`: Invoked when a given `Tank` shoots from its turret.
+
 `OnLayMine(Tank, Mine)`: Invoked when a given `Tank` lays a mine.
 
 ## To Be Continued
