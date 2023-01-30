@@ -39,9 +39,7 @@ Among the very first things you need to know is how the game loads mods.
 
 As of **v1.1** of this mod loader, the entry point from a mod to Tanks Rebirth my by making a class that inherits from `TanksMod`, which is located in `TanksRebirth.GameContent.ModSupport`. It provides a few properties and methods to get yourself into the game's code.
 
-***TODO: CHANGE IMAGE BELOW TO AN UPDATED TEMPLATE***
-
-![image](https://user-images.githubusercontent.com/60587654/184725265-bbc5c2ec-672e-45bd-8618-1408bb80f2a2.png)
+![image](https://user-images.githubusercontent.com/60587654/215614790-f2dcb3b9-1610-4ad7-b985-4756d19bffa0.png)
 
 After installing the template, this is what should be inside of it. I included a lot of the namespaces that could be useful.
 
@@ -54,6 +52,8 @@ But, if you are working with an in-development version of the game, I suggest ch
 ![image](https://user-images.githubusercontent.com/60587654/184726786-1ce64bf4-4e56-4327-8a5c-dfb627762018.png)
 
 When all of that is set up, all you have left to do is to open the `.csproj` with the IDE of your choice!
+
+Be sure consult the [documentation](https://github.com/RighteousRyan1/TanksRebirth/wiki/Documentation) if you need any pointers.
 
 ## Beginner
 
