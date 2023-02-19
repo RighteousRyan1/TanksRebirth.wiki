@@ -32,7 +32,15 @@ Hamachi is generally blocked by your computer's firewall. If pinging them (shown
 
 Some things you can do are:
 1) Disable your Firewall temporarily
-2) Whitelist Hamachi on your firewall.
+2) Whitelist Hamachi on your firewall via these steps:
+    - In Windows, go to **Control Panel** > **System and Security** > **Windows Firewall**.
+    - In Windows Firewall, on the left side of the window, click **Advanced Settings**. The Windows Firewall with Advanced Security window is displayed.
+    - At the top of the Advanced Settings window, go to **Action** > **Properties**.
+    - On the **Domain Profile** tab under State, look for **Protected network connections** and click **Customize**. The Protected Network Connections for the Domain Profile window is displayed.
+    - Under **Network Connections**, *clear* the checkbox for Hamachi. Leave all other options selected.
+    - Click OK to save your changes.
+    - Repeat steps 4-6 on both the **Private Profile** tab and **Public Profile** tab.
+    - Now you should be able to ping clients using Hamachi.
 
 Once that is done, you will want to open Tanks Rebirth.
 
