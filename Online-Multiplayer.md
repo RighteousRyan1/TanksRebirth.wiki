@@ -41,6 +41,11 @@ Some things you can do are:
     - Click OK to save your changes.
     - Repeat steps 4-6 on both the **Private Profile** tab and **Public Profile** tab.
     - Now you should be able to ping clients using Hamachi.
+        - Do note that it may be named something other than `Hamachi`. Use the `ipconfig` command in `cmd` and see if the `IPv4 Address` of a connection adapter matches the Hamachi connection you may be in. For example:
+
+![image](https://user-images.githubusercontent.com/60587654/220226471-17ed923b-79b7-429c-8b74-a93c2857123a.png)
+![image](https://user-images.githubusercontent.com/60587654/220226575-98348ff5-5354-49d3-8ca7-7c78815c913d.png)
+
 
 Once that is done, you will want to open Tanks Rebirth.
 
