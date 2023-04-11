@@ -14,6 +14,8 @@ IMPLEMENTS: `ILoadable`
 
 `void OnUnload()`: This method is called when your mod is unloaded. BE SURE to remove hooking, unsubscribe events, unload assets, and everything else that may remain in memory otherwise when your mod unloads, unused memory may remain.
 
+`T ImportAsset<T>()`: Used to import your own custom asset. Textures can be loaded as PNG, JPG, GIF (only first frame!), TIF, BMP, and DDS. Models (`.fbx`) and Shaders (`.fx`) are loaded as compiled MonoGame assets (`.xnb`) (until and only if I make a way for raw importation of models, such as glTF, FBX, OBJ, etc.). Audio can be imported from WAVE format (`.wav`) if using this method, and Ogg Vorbis (`.ogg`) if using the constructor of `OggSound`. Fonts can be loaded via the respective font library included in the game, FontStashSharp.
+
 ## ModLoader
 
 `const string ModNETVersion`: The `.NET` version being used via the game, and thus will be necessary to let the game compile your mod.
