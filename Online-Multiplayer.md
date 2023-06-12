@@ -72,6 +72,8 @@ If your friend(s) is/are connected to your Hamachi network, all they have to do 
 
 After that, if they press "**Connect to Server**," they should appear in your server. However if it doesn't work, it's because Hamachi may be finnicky. Keep trying if it doesn't work.
 
+As a way to check your connection eligibility, you can **ping** your peers by double clicking them or right clicking and pressing **Ping** within Hamachi's user interface.
+
 When they are connected, it will display their username under yours, with their client ID in parentheses `()` next to it.
 
 ![image](https://user-images.githubusercontent.com/60587654/203608590-f15f35d8-19cc-43b1-b3fd-67e24d34c500.png)
