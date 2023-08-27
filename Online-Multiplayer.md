@@ -8,44 +8,26 @@ What Online Multiplayer entails:
 
 ## Steps
 
-In order to play multiplayer in this game with your friends, you need to set-up a [Hamachi](https://www.vpn.net) account and server.
+In order to play multiplayer in this game with your friends, you need to set-up a [Radmin VPN](https://www.radmin-vpn.com) server.
 
-Once you've installed LogMeIn Hamachi, you will need to make an account.
+The process with Radmin VPN is very simple.
 
-![image](https://images-ext-1.discordapp.net/external/o49dxSkIlhxatNpYdGBczKqpTpo_H6YBJQdJACj8fS8/https/user-images.githubusercontent.com/60587654/203600453-202ab799-9203-4d3d-9970-b1ca2a3a1db3.png?width=300&height=183)
+Hover over "Network" and then press "Create Network" (or you can just press `Insert`)
+
+![image](https://github.com/RighteousRyan1/TanksRebirth/assets/60587654/da7f4961-c4b7-42a2-b7f8-43ae09ce8cc3)
+
+Once you've done that, you'll be greeted with a popup menu asking you to enter a network name and network password (as well as a password re-entry for confirmation)
+
+Enter a suitable name and password.
+
+![image](https://github.com/RighteousRyan1/TanksRebirth/assets/60587654/461650b8-7ad3-467b-8abf-d1c5d3d9da83)
+
+Once that is complete, simply have the others you wish to play with join this network via the network name and password you've just entered.
+
+![image](https://github.com/RighteousRyan1/TanksRebirth/assets/60587654/4adf7a5a-99f0-48ba-a206-09791a27c352)
+
 
 Once you've created your account and signed back in, you are, if you are hosting, going to need to "**Create a new network**."
-
-Once you're there, enter the Network ID (the username of the network) and the password of the network (and then confirm it).
-
-![image](https://user-images.githubusercontent.com/60587654/203601592-67f7db24-ee8a-4fc0-b37e-46f620b083c6.png)
-
-Once that's done, you will now be sitting in a Hamachi VPN server, which essentially links your computer to others. Do note that the IP given to each person is ***not that person's real IP address, it is just a temporary IP***.
-
-Have all other people "**Join an existing network**" from the main Hamachi menu. All they have to do is simply put in the Network ID and its respective password, and they should be connected.
-
-## How to Connect to Each Other
-
-Hamachi is generally blocked by your computer's firewall. If pinging them (shown below) does *not* work, you will have to do something about it.
-
-![image](https://user-images.githubusercontent.com/60587654/203604437-ff64b3a3-e250-4c86-b093-5fd6b26216cd.png)
-
-Some things you can do are:
-1) Disable your Firewall temporarily
-2) Whitelist Hamachi on your firewall via these steps:
-    - In Windows, go to **Control Panel** > **System and Security** > **Windows Firewall**.
-    - In Windows Firewall, on the left side of the window, click **Advanced Settings**. The Windows Firewall with Advanced Security window is displayed.
-    - At the top of the Advanced Settings window, go to **Action** > **Properties**.
-    - On the **Domain Profile** tab under State, look for **Protected network connections** and click **Customize**. The Protected Network Connections for the Domain Profile window is displayed.
-    - Under **Network Connections**, *clear* the checkbox for Hamachi. Leave all other options selected.
-    - Click OK to save your changes.
-    - Repeat steps 4-6 on both the **Private Profile** tab and **Public Profile** tab.
-    - Now you should be able to ping clients using Hamachi.
-        - Do note that it may be named something other than `Hamachi`. Use the `ipconfig` command in `cmd` and see if the `IPv4 Address` of a connection adapter matches the Hamachi connection you may be in. For example:
-
-![image](https://user-images.githubusercontent.com/60587654/220226471-17ed923b-79b7-429c-8b74-a93c2857123a.png)
-![image](https://user-images.githubusercontent.com/60587654/220226575-98348ff5-5354-49d3-8ca7-7c78815c913d.png)
-
 
 Once that is done, you will want to open Tanks Rebirth.
 
@@ -68,11 +50,13 @@ You will know if you did something right if you see this on the right of your sc
 
 ![image](https://user-images.githubusercontent.com/60587654/203607851-4b254e04-dcb0-4ac4-b211-f190d157c185.png)
 
-If your friend(s) is/are connected to your Hamachi network, all they have to do is right click your (the host's) name in Hamachi, then press "**Copy Address**." Then, all they need to do is put said IP into the "**Server IP Address**," and also being sure they are using the Port you started the server with (i.e: `7777`)
+When your friend(s) is/are connected to your Radmin VPN network, they will need to right-click the host's PC's name. To copy the IP you will need, just click "Copy IP Address"
 
-After that, if they press "**Connect to Server**," they should appear in your server. However if it doesn't work, it's because Hamachi may be finnicky. Keep trying if it doesn't work.
+![image](https://github.com/RighteousRyan1/TanksRebirth/assets/60587654/c890ed9b-da8f-499d-a5e0-1593c1ac0a0a)
 
-As a way to check your connection eligibility, you can **ping** your peers by double clicking them or right clicking and pressing **Ping** within Hamachi's user interface.
+If you are unsure how to check your PC's name, you can search up "pc name" in your Windows search bar. You will find it there. You may also change it, but you will need to restart your computer.
+
+As a way to check your connection eligibility, you can **ping** your peers by right clicking and pressing **Ping** within Radmin VPN's user interface.
 
 When they are connected, it will display their username under yours, with their client ID in parentheses `()` next to it.
 
