@@ -1,6 +1,6 @@
-# A Simple Understanding
-
 A video format can be found [here](https://youtu.be/BkTFyD8rbqc).
+
+# A Simple Understanding
 
 What Online Multiplayer entails:
 
