@@ -1,5 +1,7 @@
 # A Simple Understanding
 
+A video format can be found [here](https://youtu.be/BkTFyD8rbqc).
+
 What Online Multiplayer entails:
 
 - UDP Protocol
