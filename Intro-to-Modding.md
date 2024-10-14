@@ -55,7 +55,7 @@ When all of that is set up, all you have left to do is to open the `.csproj` wit
 
 Be sure consult the [documentation](https://github.com/RighteousRyan1/TanksRebirth/wiki/Documentation) if you need any pointers.
 
-## Starting off
+## Beginning Modding
 
 This modding API is quite trivial at its core- all it requires is you downloading the [template](https://github.com/user-attachments/files/17367251/TemplateMod.zip). This template contains the binaries for the most recent version of the game, version [1.7.1](https://github.com/RighteousRyan1/TanksRebirth/releases/tag/1.7.1-alpha).
 
@@ -95,9 +95,13 @@ Importing content has been made very simple with the `ImportContent<T>` method. 
 
 You can import the following types via `ImportAsset<T>`: `Texture2D`, `Model`, `Effect`
 
+### Texture Import
+
 However, `Model` and `Effect` require extra steps.
 
 For importing your textures, `.png` or `.jpg` are the best files types to import. you just input a relative file path into the `ImportAsset<T>` method. For example, if your image file is in your mod's directory, just pass `"filename"`, but if you create a folder for your textures (e.g: `textures`), you will pass `textures/filename` into the method. - notice the lack of a file extension. The method will find the extension itself.
+
+### Font Import
 
 To import your own fonts into the game, you must follow these steps:
 
@@ -108,6 +112,8 @@ To import your own fonts into the game, you must follow these steps:
 4) Assign `FontSystem.GetFont` to your declared `SpriteFontBase`.
     - The parameter for `GetFont` is the size of your font.
 5) You can render this font by using `TankGame.SpriteRenderer.DrawString`
+
+### Shader/Model Import
 
 For your own shaders and 3D models- you will need to compile them yourself. To do so, the easiest way is to use SuperAndyHero's [EasyXNB](https://github.com/SuperAndyHero/EasyXnb/releases/tag/2.5). This program compiles your own HLSL `.fx` files/`.fbx` model files into Tanks Rebirth's supported shader/model format.
 
