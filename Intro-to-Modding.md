@@ -7,7 +7,7 @@ I say this because my codebase definitely isn't the best, as it *heavily* improv
 Tanks Rebirth **automatically** compiles mods for you, given that you have the `.NET 8 SDK` (1.7 or higher) or the `.NET 6 SDK` (1.6.2 or lower), so you don't need an IDE per-se, but I ***highly*** recommend one as it has autocomplete and autofill. If you are looking for something in the codebase, you can just scan through an IDE as opposed to scanning through source files yourself.
 
 Recommended IDEs:
-- Visual Studio Community 2022 (2019 and older *will not* work with `.NET 6.0`)
+- Visual Studio Community 2022 (2019 and older *will not* work with `.NET 6.0` or `8.0`)
 - JetBrains Rider
 
 If you don't want to use disk space on an IDE, here are some options:
