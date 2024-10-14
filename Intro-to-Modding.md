@@ -55,12 +55,68 @@ When all of that is set up, all you have left to do is to open the `.csproj` wit
 
 Be sure consult the [documentation](https://github.com/RighteousRyan1/TanksRebirth/wiki/Documentation) if you need any pointers.
 
-## Beginner
+## Starting off
 
-TODO LATER: explain the basics of programming a mod- particularly for this game
+This modding API is quite trivial at its core- all it requires is you downloading the [template](https://github.com/user-attachments/files/17367251/TemplateMod.zip). This template contains the binaries for the most recent version of the game, version [1.7.1](https://github.com/RighteousRyan1/TanksRebirth/releases/tag/1.7.1-alpha).
 
-## Intermediate
+Interacting with this game involves the modder taking advantage of [events](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/). The template comes with a brief description commented in the method bodies of what you can do.
 
-## Advanced
+To start off, we can modify events that happen into the game by subscribing our own methods to them. For example, we can hook into `Tank.OnDamage`, as said in the comments of the `OnLoad` method.
 
-## Expert
+![image](https://github.com/user-attachments/assets/94d109d6-bff2-49c2-87a4-ea4c644eee35)
+
+Assuming you are using an IDE, pressing tab after entering `+=` will automatically declare a new method under the current one.
+
+Delete the statement that throws a new exception. We don't want our mod to crash the game!
+
+We can see there are 3 parameters here, `victim`, `destroy`, and `context`. In any of the game's events, the by-value parameters, such as integer types, floating point types, and booleans (which, under the hood, are also integer types to an extent) are read-only. Trying to change them will result in no difference to the code the game itself runs.
+
+So, with our method here, `victim` is the tank that was hit by a flying bullet/shell. We can modify the parameters of this tank by typing `victim.` and seeing what intellisense tells us.
+
+![image](https://github.com/user-attachments/assets/e3887bba-3266-4836-8276-d3a3b220b68b)
+
+Here is the beginning of our list of members, properties, and methods included within the `Tank` class. 
+
+Since generally, a tank is destroyed when it's damaged, changing a property will essentially be useless. So, we can call a method that exists within the `Tank` class, `LayMine()`.
+
+![image](https://github.com/user-attachments/assets/dccb5c89-e327-42ef-bf36-e4ca63472d76)
+
+Do note that this method will only place a mine if the tank itself is allowed to place mines and has more mines to spare.
+
+When the mod unloads via your mod's `OnUnload` method, you will have to un-subsubscribe your events via the following syntax:
+
+![image](https://github.com/user-attachments/assets/09b404fa-31d5-42c9-8109-079b9663c177)
+
+The game does not automatically un-hook events, so the moodder must do it themselves.
+
+## Importing Content
+
+Importing content has been made very simple with the `ImportContent<T>` method. Be aware that this method does not load all kinds of content, such as fonts, 3D models, and shaders. Font loading will be explained further down this section, then 3D models and shaders.
+
+You can import the following types via `ImportAsset<T>`: `Texture2D`, `Model`, `Effect`
+
+However, `Model` and `Effect` require extra steps.
+
+For importing your textures, `.png` or `.jpg` are the best files types to import. you just input a relative file path into the `ImportAsset<T>` method. For example, if your image file is in your mod's directory, just pass `"filename"`, but if you create a folder for your textures (e.g: `textures`), you will pass `textures/filename` into the method. - notice the lack of a file extension. The method will find the extension itself.
+
+To import your own fonts into the game, you must follow these steps:
+
+1) Initialize your own `FontSystem` via `FontStashSharp`
+2) Register your font's data to the `FontSystem` via `FontSystem.AddFont`
+    - Use `File.ReadAllBytes` on your font's directory as the parameter for `AddFont`
+3) Declare a `SpriteFontBase` for your font to use for in-game rendering.
+4) Assign `FontSystem.GetFont` to your declared `SpriteFontBase`.
+    - The parameter for `GetFont` is the size of your font.
+5) You can render this font by using `TankGame.SpriteRenderer.DrawString`
+
+For your own shaders and 3D models- you will need to compile them yourself. To do so, the easiest way is to use SuperAndyHero's [EasyXNB](https://github.com/SuperAndyHero/EasyXnb/releases/tag/2.5). This program compiles your own home-written HLSL `.fx` files into Tanks Rebirth's supported shader/model format.
+
+Once you have access to your compiled shader/model, you just input the file path WITHOUT the extension into `ImportAsset<T>`, using either `Effect` for shaders and `Model` for 3D models for the generic parameter, `T`.
+
+## Making Custom Tanks
+
+// TODO
+
+## Changing Vanilla Behavior
+
+// TODO
