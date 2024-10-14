@@ -91,7 +91,7 @@ The game does not automatically un-hook events, so the moodder must do it themse
 
 ## Importing Content
 
-Importing content has been made very simple with the `ImportContent<T>` method. Be aware that this method does not load all kinds of content, such as fonts, 3D models, and shaders. Font loading will be explained further down this section, then 3D models and shaders.
+Importing content has been made very simple with the `ImportContent<T>` method. Be aware that this method does load all raw forms of content, such as fonts, 3D models, and shaders. Font loading will be explained further down this section, then 3D models and shaders.
 
 You can import the following types via `ImportAsset<T>`: `Texture2D`, `Model`, `Effect`
 
