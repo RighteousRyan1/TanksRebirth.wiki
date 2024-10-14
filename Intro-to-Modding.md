@@ -109,7 +109,7 @@ To import your own fonts into the game, you must follow these steps:
     - The parameter for `GetFont` is the size of your font.
 5) You can render this font by using `TankGame.SpriteRenderer.DrawString`
 
-For your own shaders and 3D models- you will need to compile them yourself. To do so, the easiest way is to use SuperAndyHero's [EasyXNB](https://github.com/SuperAndyHero/EasyXnb/releases/tag/2.5). This program compiles your own home-written HLSL `.fx` files into Tanks Rebirth's supported shader/model format.
+For your own shaders and 3D models- you will need to compile them yourself. To do so, the easiest way is to use SuperAndyHero's [EasyXNB](https://github.com/SuperAndyHero/EasyXnb/releases/tag/2.5). This program compiles your own HLSL `.fx` files/`.fbx` model files into Tanks Rebirth's supported shader/model format.
 
 Once you have access to your compiled shader/model, you just input the file path WITHOUT the extension into `ImportAsset<T>`, using either `Effect` for shaders and `Model` for 3D models for the generic parameter, `T`.
 
