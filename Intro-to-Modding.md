@@ -107,11 +107,11 @@ Sounds can be imported or just directly played through the Tanks Rebirth framewo
 
 To play a sound you want to play, you will have to create a new `OggAudio`. Tanks Rebirth only supports the OGG Vorbis format, since disk space optimization is always great. In order to import your sound, you must get the path to your mod, via your mod's `ModPath` property.
 
-`yourFileName.ogg` can have the file prepended, such as `sounds/yourFileName.ogg`, or just add `sounds` as a string parameter before `yourFileName.ogg`.
-
 ```cs
-OggAudio ExampleAudio = new OggAudio(Path.Combine(ModLoader.ModsPath, nameof(ExampleMod), "example_sound.ogg"));
+OggAudio ExampleAudio = new OggAudio(Path.Combine(ModPath, "example_sound.ogg"));
 ```
+
+Folders can be prepended, as always.
 
 To play your sounds, we would just call `ExampleAudio.Play();`.
 
