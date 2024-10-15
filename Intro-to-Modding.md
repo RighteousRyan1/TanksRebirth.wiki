@@ -87,7 +87,7 @@ When the mod unloads via your mod's `OnUnload` method, you will have to un-subsu
 
 ![image](https://github.com/user-attachments/assets/09b404fa-31d5-42c9-8109-079b9663c177)
 
-The game does not automatically un-hook events, so the moodder must do it themselves.
+The game does not automatically un-hook events, so the modder must do it themselves.
 
 ## Importing Content
 
