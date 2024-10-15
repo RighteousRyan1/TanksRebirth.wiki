@@ -95,9 +95,9 @@ Importing content has been made very simple with the `ImportContent<T>` method. 
 
 You can import the following types via `ImportAsset<T>`: `Texture2D`, `Model`, `Effect`
 
-### Texture Import
-
 However, `Model` and `Effect` require extra steps.
+
+### Texture Import
 
 For importing your textures, `.png` or `.jpg` are the best files types to import. you just input a relative file path into the `ImportAsset<T>` method. For example, if your image file is in your mod's directory, just pass `"filename"`, but if you create a folder for your textures (e.g: `textures`), you will pass `textures/filename` into the method. - notice the lack of a file extension. The method will find the extension itself.
 
@@ -120,7 +120,7 @@ To play your sounds, we would just call `ExampleAudio.Play();`.
 To import your own fonts into the game, you must follow these steps:
 
 1) Initialize your own `FontSystem` via `FontStashSharp`
-2) Register your font's data to the `FontSystem` via `FontSystem.AddFont`
+2) Register your font's data to the `FontSystem` via `FontSystem.AddFont`.
     - Use `File.ReadAllBytes` on your font's directory as the parameter for `AddFont`
 3) Declare a `SpriteFontBase` for your font to use for in-game rendering.
 4) Assign `FontSystem.GetFont` to your declared `SpriteFontBase`.
