@@ -99,7 +99,7 @@ However, `Model` and `Effect` require extra steps.
 
 ### Texture Import
 
-For importing your textures, `.png` or `.jpg` are the best files types to import. you just input a relative file path into the `ImportAsset<T>` method. For example, if your image file is in your mod's directory, just pass `"filename"`, but if you create a folder for your textures (e.g: `textures`), you will pass `textures/filename` into the method. - notice the lack of a file extension. The method will find the extension itself.
+For importing your textures, `.png` or `.jpg` are the best files types to import. you just input a relative file path into the `ImportAsset<T>` method. For example, if your image file is in your mod's directory, just pass `"filename"`, but if you create a folder for your textures (e.g: `textures`), you will pass `"textures/filename"` into the method. - notice the lack of a file extension. The method will find the extension itself.
 
 ### Sound Import
 
