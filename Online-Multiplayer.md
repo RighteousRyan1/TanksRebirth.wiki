@@ -36,7 +36,7 @@ You will have a list of credentials that will need to be entered in.
 
 ### Steps
 
-If you are the ***HOST***, you will need to input your private IP or just `localhost` into the "**Server IP Address**" text box.
+If you are the ***HOST***, you will need to input your RadminVPN IP or just `localhost` into the "**Server IP Address**" text box.
 You can make the port practically anything, but I personally recommend `7777`.
 
 Be sure to give yourself a username and give the server a name, and give the server a password, but only if you plan on hosting a port forwarded server yourself. Otherwise, the password isn't particularly important.
