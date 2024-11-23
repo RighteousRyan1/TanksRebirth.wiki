@@ -28,9 +28,6 @@ Once that is complete, simply have the others you wish to play with join this ne
 
 ![image](https://github.com/RighteousRyan1/TanksRebirth/assets/60587654/4adf7a5a-99f0-48ba-a206-09791a27c352)
 
-
-Once you've created your account and signed back in, you are, if you are hosting, going to need to "**Create a new network**."
-
 Once that is done, you will want to open Tanks Rebirth.
 
 Navigate your way to the "Multiplayer" menu.
