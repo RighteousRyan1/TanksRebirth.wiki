@@ -1,5 +1,3 @@
-# Making Custom Tanks
-
 Making your own tank is also made very simple with the Tanks Rebirth modding API.
 
 To make your own tank, make a new class, and have it extend from `ModTank`, like so:
