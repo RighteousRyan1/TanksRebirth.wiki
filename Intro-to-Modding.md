@@ -41,7 +41,7 @@ As of **v1.1** of this mod loader, the entry point from a mod to Tanks Rebirth m
 
 ![image](https://user-images.githubusercontent.com/60587654/215614790-f2dcb3b9-1610-4ad7-b985-4756d19bffa0.png)
 
-After installing the template, this is what should be inside of it. I included a lot of the namespaces that could be useful.
+After installing the [template](https://github.com/user-attachments/files/18390762/TemplateMod.zip), this is what should be inside of it. I included a lot of the namespaces that could be useful.
 
 Until the in-game mod skeleton maker is available, you will need to change the name of your `.csproj` file to what you want the name of the mod to be. Be sure that the folder name is the same as the name of your mod's project.
 
@@ -57,7 +57,7 @@ Be sure consult the [documentation](https://github.com/RighteousRyan1/TanksRebir
 
 ## Beginning Modding
 
-This modding API is quite trivial at its core- all it requires is you downloading the [template](https://github.com/user-attachments/files/17367251/TemplateMod.zip). This template contains the binaries for the most recent version of the game, version [1.7.1](https://github.com/RighteousRyan1/TanksRebirth/releases/tag/1.7.1-alpha).
+This modding API is quite trivial at its core- all it requires is you downloading the template. This template contains the binaries for the most recent version of the game, version [1.7.1](https://github.com/RighteousRyan1/TanksRebirth/releases/tag/1.7.1-alpha).
 
 Interacting with this game involves the modder taking advantage of [events](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/). The template comes with a brief description commented in the method bodies of what you can do.
 
