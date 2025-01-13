@@ -1,6 +1,6 @@
 # Custom Netcode
 
-There are things in the game that, in multiplayer, need syncing across the net. Things that are rendered to your window are examples of client-sided processes. Things that are necessary for everyone to see in the same spot in order for gameplay to appear properly to each player, are server-sided processes.
+There are things in the game that, in multiplayer, need syncing across the net. Things that are rendered to your window are examples of client-sided processes. Things that are necessary for everyone to see in the same spot in order for gameplay to appear properly to each player are server-sided processes.
 
 In Tanks Rebirth, the player to create the server is *also* the server. Information is sent back and forth between each client and the host's computer.
 In order to synchronize data between the server and all of its clients, we must send small snippets of ordered data through networking sockets, which are called packets.
