@@ -41,7 +41,7 @@ As of **v1.1** of this mod loader, the entry point from a mod to Tanks Rebirth m
 
 ![image](https://user-images.githubusercontent.com/60587654/215614790-f2dcb3b9-1610-4ad7-b985-4756d19bffa0.png)
 
-After installing the [template](https://github.com/user-attachments/files/18390762/TemplateMod.zip), this is what should be inside of it. I included a lot of the namespaces that could be useful.
+After installing the [template](https://github.com/user-attachments/files/18402688/TemplateMod.zip), this is what should be inside of it. I included a lot of the namespaces that could be useful.
 
 Until the in-game mod skeleton maker is available, you will need to change the name of your `.csproj` file to what you want the name of the mod to be. Be sure that the folder name is the same as the name of your mod's project.
 
