@@ -28,7 +28,7 @@ In order to differentiate what information is being sent, developers use identif
 
 As stated above, `message.Put` is how you put data into a packet, but how do we properly transfer this information between clients?
 
-First, we need to create our own, unique packet identification so our packets not only don't overlap with Rebirth's own packet identifiers, but also do not clash with any other mods that may have their own netcode. To do this, we need a line akin to the following when our mod is loaded. Declare an `int`, preferably `static`, as a field within the class you wish to contain this information.
+First, we need to create our own unique packet identification so our packets not only don't overlap with Rebirth's own packet identifiers, but also do not clash with any other mods that may have their own netcode. To do this, we need a line akin to the following when our mod is loaded. Declare an `int`, preferably `static`, as a field within the class you wish to contain this information.
 ```cs
 public override void OnLoad() {
     MyTestPacket = PacketID.AddPacketId(nameof(MyTestPacket));
@@ -123,7 +123,7 @@ Finally, to cover delivery methods.
 
 Delivery methods are quite important in the realm of netcode because if we ensure that the data we send is reliably ordered to how it was constructed, but it can easily bottleneck the delivery process. As a rule of thumb, the brief descriptions of the following `DeliveryMethod`s are useful for knowing when to apply which to a situation.
 
-`ReliableOrdered`: This is information that is *crucial* to arrive, and in the correct order. For example, packets that are send inconsistently and are read at specific points in gameplay will most likely need this delivery method. Packets will not suffer from duplication in the case of poor internet stability. This is the slowest but most reliable method of delivery.
+`ReliableOrdered`: This is information that is *crucial* to arrive, and in the correct order. For example, packets that are sent inconsistently and are read at specific points in gameplay will most likely need this delivery method. Packets will not suffer from duplication in the case of poor internet stability. This is the slowest but most reliable method of delivery.
 
 `Sequenced`: This is information that won't ruin gameplay or information if it doesn't successfully arrive to the server/other clients. This is a marginally faster method of delivery at the risk of information being dropped. If this information arrives, it will be ordered, and will not be duplicated.
 
