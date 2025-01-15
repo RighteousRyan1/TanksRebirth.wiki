@@ -83,7 +83,7 @@ public static void SendTestPacket(string text) {
 
     // This is how our data is sent to the server. We end up handling the data again within the scope of the server.
     // Delivery methods will be covered after the next couple of code blocks.
-    Client.client.Send(message, LiteNetLib.DeliveryMethod.ReliableOrdered);
+    Client.NetClient.Send(message, LiteNetLib.DeliveryMethod.ReliableOrdered);
 }
 ```
 Now that we have this code, we have to manage what happens on the server when it receives the code from the final line in that code block.
@@ -100,7 +100,7 @@ private void NetPlay_OnReceiveServerPacket(int packet, LiteNetLib.NetPeer peer, 
         message.Put(reader.GetString());
         // Using this method, we send the data within the newly created NetDataWriter to each client, but excluding the client who sent the data.
         // The final parameter, 'peer', is not necessary, but is useful. You only need to add this if you don't want any data being sent back to the sender.
-        Server.serverNetManager.SendToAll(message, LiteNetLib.DeliveryMethod.ReliableOrdered, peer);
+        Server.NetManager.SendToAll(message, LiteNetLib.DeliveryMethod.ReliableOrdered, peer);
     }
 }
 ```
