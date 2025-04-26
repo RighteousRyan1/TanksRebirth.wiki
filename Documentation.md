@@ -2,7 +2,7 @@
 
 Classes, structs, etc.
 
-## TanksMod
+# TanksMod
 
 IMPLEMENTS: `ILoadable`
 
@@ -28,16 +28,16 @@ IMPLEMENTS: `ILoadable`
 
 Subscribe your methods to these for full effect!
 
-## ModLoader
+# ModLoader
 
 `OnFinishModLoading()`: Invoked when all mods are finished loading.
 `OnModPostLoad(TanksMod mod)`: Invoked when a mod is loaded. Said mod is also passed into this event.
 
-## AITank
+# AITank
 
 `PostExecuteAI(Tank)`: Invoked after the AI of a given `AITank` is ran.
 
-## Block
+# Block
 
 `OnPostUpdate(Block)`: Invoked after a given `Block` is updated.
 
@@ -45,7 +45,7 @@ Subscribe your methods to these for full effect!
 
 `OnInitialize(Block)`: Invoked after a given `Block` is initialized/constructed.
 
-## Crate
+# Crate
 
 `OnPostUpdate(Crate)`: Invoked after a given `Crate` is updated.
 
@@ -53,13 +53,13 @@ Subscribe your methods to these for full effect!
 
 `OnOpen(Crate)`: Invoked after a given `Crate` is opened, and after all of the opening logic is ran.
 
-## Explosion
+# Explosion
 
 `OnPostUpdate(Explosion)`: Invoked after a given `Explosion` is updated.
 
 `OnPostRender(Explosion)`: Invoked after a given `Explosion` is rendered.
 
-## GameHandler
+# GameHandler
 
 `OnLoadTankScene()`: Invoked after the game's scene is finished loading (music, ambience tracks, graphics).
 
@@ -69,7 +69,7 @@ Subscribe your methods to these for full effect!
 
 `OnMissionCleanup()`: Invoked after the game scene is cleaned up (i.e: to prepare the next mission in a campaign).
 
-## MapRenderer
+# MapRenderer
 
 `PostLoadBounds()`: Invoked after the game's map's boundary graphics model (the (normally) wooden blocks enclosing the playing field) is loaded.
 
@@ -77,7 +77,7 @@ Subscribe your methods to these for full effect!
 
 `PostLoadTextures()`: Invoked after the textures that are applied to the map's meshes are loaded, but not applied.
 
-## Mine
+# Mine
 
 `OnPostUpdate(Mine)`: Invoked after a given `Explosion` is updated.
 
@@ -85,11 +85,11 @@ Subscribe your methods to these for full effect!
 
 `OnExplode(Mine)`: Invoked after a mine is set to explode, and a new `Explosion` is created.
 
-## Powerup
+# Powerup
 
 To be documented...
 
-## Shell
+# Shell
 
 `OnPostUpdate(Shell)`: Invoked after a given `Shell` is updated.
 
@@ -101,7 +101,7 @@ To be documented...
 
 `OnDestroy(Shell)`: Invoked when a given `Shell` is destroyed.
 
-## Tank
+# Tank
 
 `OnPostUpdate(Tank)`: Invoked after a given `Tank` is updated.
 
