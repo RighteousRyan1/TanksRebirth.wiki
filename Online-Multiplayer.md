@@ -2,11 +2,9 @@ A video format can be found [here](https://youtu.be/BkTFyD8rbqc).
 
 # A Simple Understanding
 
-What Online Multiplayer entails:
-
 - UDP Protocol
 - P2P Connection
-- **No Port Forwarding**
+- Port fowarding works, but if you cannot port forward, this guide is for you
 
 ## Steps
 
