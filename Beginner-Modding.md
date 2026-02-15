@@ -15,43 +15,48 @@ For any tank, the modder will want to define properties of the tank when it is s
 From here, we can change the properties of the AI tank via the parameter `tank`. Here is the code that goes into the overridden method, which creates a tank identical to the Ash tank.
 
 ```cs
-tank.AiParams.MeanderAngle = MathHelper.ToRadians(30);
-tank.AiParams.MeanderFrequency = 15;
-tank.AiParams.TurretMeanderFrequency = 40;
-tank.AiParams.TurretSpeed = 0.01f;
-tank.AiParams.AimOffset = MathHelper.ToRadians(40);
+aiParams.MaxAngleRandomTurn = MathHelper.ToRadians(30);
+aiParams.RandomTimerMaxMove = 15;
+aiParams.RandomTimerMinMove = 10;
+aiParams.AwarenessFriendlyMine = 120;
+aiParams.AwarenessFriendlyShell = 120;
+aiParams.AwarenessHostileMine = 40;
+aiParams.AwarenessHostileShell = 40;
+aiParams.CantShootWhileFleeing = true;
+aiParams.AggressivenessBias = 0.03f;
+aiParams.MaxQueuedMovements = 4;
+aiParams.ObstacleAwarenessMovement = 30;
+aiParams.AimOffset = MathHelper.ToRadians(40);
+aiParams.DetectionForgivenessSelf = MathHelper.ToRadians(5);
+aiParams.DetectionForgivenessFriendly = MathHelper.ToRadians(20);
+aiParams.DetectionForgivenessHostile = MathHelper.ToRadians(20);
+aiParams.RandomTimerMaxShoot = 45;
+aiParams.RandomTimerMinShoot = 30;
+aiParams.TurretSpeed = 0.01f;
+aiParams.TurretMovementTimer = 45;
+aiParams.TankAwarenessShoot = 70;
 
-tank.AiParams.Inaccuracy = 0.9f;
+aiParams.BaseXP = 0.015f;
 
-tank.AiParams.PursuitLevel = 0.4f;
-tank.AiParams.PursuitFrequency = 300;
+// Then, the tank parameters
 
-tank.AiParams.ProjectileWarinessRadius_PlayerShot = 40;
-tank.AiParams.ProjectileWarinessRadius_AIShot = 70;
-tank.AiParams.MineWarinessRadius_PlayerLaid = 40;
-tank.AiParams.MineWarinessRadius_AILaid = 70;
+properties.Acceleration = 0.3f;
+properties.Deceleration = 0.6f;
+properties.MaxSpeed = 1.2f;
+properties.TurningSpeed = 0.08f;
+properties.MaximalTurn = MathHelper.ToRadians(10);
+properties.ShellLimit = 1;
+properties.RicochetCount = 1;
+properties.ShellCooldown = 180;
+properties.ShellSpeed = 3f;
+properties.ShootStun = 10;
 
-tank.Properties.TurningSpeed = 0.08f;
-tank.Properties.MaximalTurn = MathHelper.ToRadians(10);
 
-tank.Properties.ShootStun = 3;
-tank.Properties.ShellCooldown = 180;
-tank.Properties.ShellLimit = 1;
-tank.Properties.ShellSpeed = 3f;
-tank.Properties.ShellType = ShellID.Standard;
-tank.Properties.RicochetCount = 1;
-
-tank.Properties.Invisible = false;
-tank.Properties.Stationary = false;
-
-tank.Properties.TreadPitch = 0.085f;
-tank.Properties.MaxSpeed = 1.2f;
-
-tank.Properties.MineCooldown = 0;
-tank.Properties.MineLimit = 0;
-tank.Properties.MineStun = 0;
-
-tank.AiParams.BlockWarinessDistance = 25;
+properties.ShellType = ShellID.Standard;
+properties.Invisible = false;
+properties.Stationary = false;
+properties.ShellHoming = new();
+properties.TreadPitch = 0.085f;
 ```
 
 The description for each of these parameters are documented via the XML file given in the `projrefs` folder. Assuming you're in an IDE, you can hover over the properties and they will have a brief description for each.
