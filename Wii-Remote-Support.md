@@ -2,7 +2,7 @@
 
 Connecting a Wii remote (Wiimote) to Tanks Rebirth is very simple.
 
-As of version 1.8.2, Wiimote support has been added to the game. But, in order to get started, you will need:
+As of version alpha 1.9, Wiimote support has been added to the game. But, in order to get started, you will need:
 
 - A Wiimote
 - A Sensor bar or a hacky IR alternative
