@@ -39,7 +39,7 @@ Among the very first things you need to know is how the game loads mods.
 
 As of **v1.1** of this mod loader, the entry point from a mod to Tanks Rebirth my by making a class that inherits from `TanksMod`, which is located in `TanksRebirth.GameContent.ModSupport`. It provides a few properties and methods to get yourself into the game's code.
 
-![image](https://user-images.githubusercontent.com/60587654/215614790-f2dcb3b9-1610-4ad7-b985-4756d19bffa0.png)
+<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/79126334-c3c5-453d-a39b-f0b2febf954f" />
 
 After installing the [template mod](https://github.com/user-attachments/files/34249927/TemplateMod.zip), this is what should be inside of it. I included a lot of the namespaces that could be useful.
 
@@ -57,7 +57,7 @@ Be sure consult the [documentation](https://github.com/RighteousRyan1/TanksRebir
 
 ## Beginning Modding
 
-This modding API is quite trivial at its core- all it requires is you downloading the template. This template contains the binaries for the most recent version of the game, version [1.7.1](https://github.com/RighteousRyan1/TanksRebirth/releases/tag/1.7.1-alpha).
+This modding API is quite trivial at its core- all it requires is you downloading the template. This template contains the binaries for the most recent version of the game, version [alpha 1.9](https://github.com/RighteousRyan1/TanksRebirth/releases/tag/1.9-alpha).
 
 Interacting with this game involves the modder taking advantage of [events](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/). The template comes with a brief description commented in the method bodies of what you can do.
 
@@ -87,7 +87,7 @@ When the mod unloads via your mod's `OnUnload` method, you will have to un-subsu
 
 ![image](https://github.com/user-attachments/assets/09b404fa-31d5-42c9-8109-079b9663c177)
 
-The game does not automatically un-hook events, so the modder must do it themselves.
+The game now attempts to automatically un-hook events, so it's not necessary, but it is good practice to do it yourself.
 
 ## Cool Shortcuts
 
