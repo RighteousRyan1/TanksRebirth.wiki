@@ -58,6 +58,6 @@ Refer to the following guide for arch Linux [here](https://wiki.archlinux.org/ti
 
 ## Pairing to Tanks Rebirth
 
-Once you have properly connected your Wiimote to your system, simply press **MOTE** on your keyboard, that is, pressing all 4 letters in **MOTE**. Doing this will enable/disable your Wiimote (depending on if it's connected or not). Your battery life will be visible in the bottom-left of the screen during gameplay, as a percentage.
+Once you have properly connected your Wiimote to your system, simply open your console with tilde (~) on your keyboard, typing `wiimote_toggle`, then pressing enter. Doing this will enable/disable your Wiimote (depending on if it's connected or not). Your battery life will be visible in the bottom-left of the screen during gameplay, as a percentage.
 
 Enjoy Tanks Rebirth with a Wiimote!
